@@ -1,0 +1,2 @@
+Rule-Based Library Chatbot
+This project is a purely rule-based conversational agent designed for a Library System. It uses Regular Expressions (Regex) to map user keywords to predefined responses, simulating early AI expert systems.
